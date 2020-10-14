@@ -11,7 +11,7 @@ WaterArea
 
 **Inherits:** 
 
-Defines an area in which a `HydroRigidBody <class_HydroRigidBody.rest>`_ will be affected by buoyancy and related forces.
+Defines an area in which a `HydroRigidBody <class_HydroRigidBody>`_ will be affected by buoyancy and related forces.
 
 Description
 -----------
