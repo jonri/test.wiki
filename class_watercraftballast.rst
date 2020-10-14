@@ -10,12 +10,12 @@ WatercraftBallast
 
 **Inherits:** 
 
-Allows off-center weight to be added to a `HydroRigidBody<class_HydroRigidBody>`_
+Allows off-center weight to be added to a `HydroRigidBody <class_HydroRigidBody>`_
 
 Description
 -----------
 
-By default, the mass of a `HydroRigidBody<class_HydroRigidBody>`_ is centered at the origin of the object.  Adding additional weight at various points can improve realism in some cases. The WatercraftBallast node allows you to position a point mass at a specific location.  This can be useful for cases such as:
+By default, the mass of a `HydroRigidBody <class_HydroRigidBody>`_ is centered at the origin of the object.  Adding additional weight at various points can improve realism in some cases. The WatercraftBallast node allows you to position a point mass at a specific location.  This can be useful for cases such as:
 
 - Creating a keel on a sailboat
 
@@ -27,9 +27,9 @@ Properties
 ----------
 
 +---------+--------------------------------------------------------+
-| float   | `mass<class_WatercraftBallast_property_mass>`_     |
+| float   | `mass <class_WatercraftBallast_property_mass>`_     |
 +---------+--------------------------------------------------------+
-| Vector3 | `origin<class_WatercraftBallast_property_origin>`_ |
+| Vector3 | `origin <class_WatercraftBallast_property_origin>`_ |
 +---------+--------------------------------------------------------+
 
 Property Descriptions

@@ -10,22 +10,22 @@ WatercraftPropulsion
 
 **Inherits:** 
 
-Adds a propulsion system to a `HydroRigidBody<class_HydroRigidBody>`_
+Adds a propulsion system to a `HydroRigidBody <class_HydroRigidBody>`_
 
 Description
 -----------
 
-This can be used to add prop or jet drives, bow thrusters, or more to a `HydroRigidBody<class_HydroRigidBody>`_-based watercraft.  The propulsion system will only provide thrust when its origin is underwater.
+This can be used to add prop or jet drives, bow thrusters, or more to a `HydroRigidBody <class_HydroRigidBody>`_-based watercraft.  The propulsion system will only provide thrust when its origin is underwater.
 
 Properties
 ----------
 
 +---------+-----------------------------------------------------------------+
-| Vector3 | `direction<class_WatercraftPropulsion_property_direction>`_ |
+| Vector3 | `direction <class_WatercraftPropulsion_property_direction>`_ |
 +---------+-----------------------------------------------------------------+
-| Vector3 | `origin<class_WatercraftPropulsion_property_origin>`_       |
+| Vector3 | `origin <class_WatercraftPropulsion_property_origin>`_       |
 +---------+-----------------------------------------------------------------+
-| float   | `value<class_WatercraftPropulsion_property_value>`_         |
+| float   | `value <class_WatercraftPropulsion_property_value>`_         |
 +---------+-----------------------------------------------------------------+
 
 Property Descriptions

@@ -10,7 +10,7 @@ WatercraftRudder
 
 **Inherits:** 
 
-Adds a steerable rudder to a `HydroRigidBody<class_HydroRigidBody>`_.
+Adds a steerable rudder to a `HydroRigidBody <class_HydroRigidBody>`_.
 
 Description
 -----------
@@ -21,13 +21,13 @@ Properties
 ----------
 
 +---------+-------------------------------------------------------------+
-| float   | `depth<class_WatercraftRudder_property_depth>`_         |
+| float   | `depth <class_WatercraftRudder_property_depth>`_         |
 +---------+-------------------------------------------------------------+
-| Vector3 | `direction<class_WatercraftRudder_property_direction>`_ |
+| Vector3 | `direction <class_WatercraftRudder_property_direction>`_ |
 +---------+-------------------------------------------------------------+
-| float   | `length<class_WatercraftRudder_property_length>`_       |
+| float   | `length <class_WatercraftRudder_property_length>`_       |
 +---------+-------------------------------------------------------------+
-| Vector3 | `origin<class_WatercraftRudder_property_origin>`_       |
+| Vector3 | `origin <class_WatercraftRudder_property_origin>`_       |
 +---------+-------------------------------------------------------------+
 
 Property Descriptions
