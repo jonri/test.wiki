@@ -10,7 +10,7 @@ HydroRigidBody
 
 **Inherits:** 
 
-A RigidBody with buoyancy and other related forces when it is inside a `WaterArea <class_WaterArea>`_.
+A RigidBody with buoyancy and other related forces when it is inside a `WaterArea <class_WaterArea>`_.  Testing Github auto-sync wiki again.
 
 Description
 -----------
